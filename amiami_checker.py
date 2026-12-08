@@ -153,20 +153,51 @@ def _int(v) -> int | None:
         return None
 
 
-def _list_price(p: dict) -> int | None:
+_LIST_KEY_RX = re.compile(r"list.?price|price.?list|teika|regular.?price|original.?price|msrp", re.I)
+
+
+def _list_price(p: dict, price: int | None = None) -> int | None:
+    """Full (list) price: known key names first, then any key that looks like a list price.
+    A value is only accepted if it is higher than the selling price (when that is known)."""
+    ok = lambda n: n and (price is None or n > price)
     for key in LIST_PRICE_KEYS:
-        if (n := _int(p.get(key))):
+        if ok(n := _int(p.get(key))):
+            return n
+    for key, v in p.items():
+        if _LIST_KEY_RX.search(key) and ok(n := _int(v)):
             return n
     return None
 
 
+def _flatten(d: dict, prefix: str = "") -> dict:
+    """{'item': {'list_price': 1}} -> {'item.list_price': 1} (for searching nested replies)."""
+    out = {}
+    for k, v in d.items():
+        if isinstance(v, dict):
+            out.update(_flatten(v, f"{prefix}{k}."))
+        else:
+            out[f"{prefix}{k}"] = v
+    return out
+
+
+_debug_printed = False
+
+
 def fetch_detail_en(gcode: str) -> dict:
+    global _debug_printed
     r = _get(DETAIL_API_URL, headers=API_HEADERS, params={"gcode": gcode, "lang": "eng"})
     try:
         data = r.json()
     except ValueError:
         raise BlockedError("amiami.com item API did not return JSON")
-    return data.get("item") or {}
+    if not _debug_printed:  # once per run: show everything AmiAmi sent, for troubleshooting
+        _debug_printed = True
+        flat = {k: v for k, v in _flatten(data).items() if not isinstance(v, (list, str)) or len(str(v)) < 80}
+        print(f"[debug] item API reply for {gcode}: {json.dumps(flat, ensure_ascii=False, default=str)[:6000]}",
+              file=sys.stderr)
+    item = data.get("item") if isinstance(data.get("item"), dict) else None
+    # Fall back to the whole reply flattened, in case the fields are not under "item"
+    return item or {k.split(".")[-1]: v for k, v in _flatten(data).items()}
 
 
 def format_price(i: "Item", bold: bool = False) -> str:
@@ -238,14 +269,18 @@ def collect() -> list[Item]:
             status = _status(p)
             if status is None:
                 continue
+            price = _int(p.get("c_price_taxed")) or _int(p.get("min_price"))
+            if not found:  # once per run, for troubleshooting
+                print(f"[debug] search result fields for {gcode}: "
+                      f"{json.dumps(p, ensure_ascii=False, default=str)[:3000]}", file=sys.stderr)
             found[gcode] = Item(
                 category=category,
                 gcode=gcode,
                 name_en=name_en,
                 name_ja=ja_cache.get(gcode, ""),
                 status=status,
-                price_jpy=_int(p.get("c_price_taxed")) or _int(p.get("min_price")),
-                full_price_jpy=_list_price(p),
+                price_jpy=price,
+                full_price_jpy=_list_price(p, price),
                 release=(p.get("releasedate") or "")[:10],
                 url=ORDER_URL_EN.format(gcode=gcode),
             )
@@ -261,10 +296,10 @@ def collect() -> list[Item]:
         except Exception as exc:
             print(f"[warn] {it.gcode}: could not read full price ({exc})", file=sys.stderr)
             continue
-        it.full_price_jpy = _list_price(detail)
         it.price_jpy = _int(detail.get("c_price_taxed")) or it.price_jpy
-        fields = {k: v for k, v in detail.items() if re.search("price|discount", k, re.I)}
-        print(f"[info] {it.gcode} price fields: {fields}", file=sys.stderr)
+        it.full_price_jpy = _list_price(detail, it.price_jpy)
+        fields = {k: v for k, v in detail.items() if re.search("price|discount|rate|teika|sale", k, re.I)}
+        print(f"[info] {it.gcode} price fields: {fields} -> full price used: {it.full_price_jpy}", file=sys.stderr)
         time.sleep(1.5)
 
     # Fill in missing Japanese names (only items not cached yet -> few requests)
