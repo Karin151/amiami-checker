@@ -8,21 +8,28 @@ Finds items from these two series that can currently be bought or pre-ordered
   * メタリックモンスターズギャラリー  -> "Metallic Monsters"
   * メタリックアイテムズギャラリー    -> "Metallic Items"  (incl. "...Special")
 
-For every item it reports the English name, the Japanese name, the status,
-the price and a link to the order page.
+For every item it reports the English name, the Japanese name, the status, the price
+(with the full price and the saving when discounted) and a link to the order page.
 
 Outputs:
   results/latest.md    – human readable report (also shown in the GitHub Actions summary)
   results/latest.json  – machine readable, used to flag items that are NEW since last run
-  data/ja_names.json   – cache of Japanese names (gcode -> name); you can edit it by hand
+  data/ja_names.json   – Japanese names (gcode -> name). Filled automatically; edit by hand to override.
 
 Optional notifications (set as environment variables / GitHub secrets):
+  DISCORD_WEBHOOK_URL (+ DISCORD_USER_ID or DISCORD_ROLE_ID to be pinged)
   TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID
-  DISCORD_WEBHOOK_URL
   NOTIFY_MODE = "all" (default, send the full list every run) or "changes" (only when the list changed)
 
 Other settings:
   INCLUDE_PREOWNED = "1" to also list pre-owned stock (default: new items only)
+
+AmiAmi API fields used (checked against real replies):
+  search /items : gname, gcode, min_price (price you pay), c_price_taxed (full price incl. tax),
+                  order_closed_flg, preorderitem, list_backorder_available, condition_flg, resale_flg
+  detail /item  : price (price you pay), c_price_taxed (full price incl. tax),
+                  sname_simple_j (Japanese name), releasedate (current release, e.g. "May-2027")
+  Note: list_price is the full price WITHOUT tax, so it is not used.
 """
 
 from __future__ import annotations
@@ -34,23 +41,18 @@ import sys
 import time
 from dataclasses import dataclass, asdict
 from datetime import datetime, timedelta, timezone
-from html import unescape
 from pathlib import Path
 
 from curl_cffi import requests
 
 # --------------------------------------------------------------------------- config
 
-API_URL = "https://api.amiami.com/api/v1.0/items"
+SEARCH_API_URL = "https://api.amiami.com/api/v1.0/items"
+DETAIL_API_URL = "https://api.amiami.com/api/v1.0/item"
 API_HEADERS = {"X-User-Key": "amiami_dev"}  # the same public key amiami.com's own web page sends
 PER_PAGE = 30
 IMPERSONATE = "chrome"
-
 ORDER_URL_EN = "https://www.amiami.com/eng/detail/?gcode={gcode}"
-DETAIL_API_URL = "https://api.amiami.com/api/v1.0/item"
-# Field names AmiAmi may use for the full / list price (first one found wins)
-LIST_PRICE_KEYS = ("list_price", "c_list_price_taxed", "list_price_taxed", "price_list", "teika")
-DETAIL_URL_JP = "https://www.amiami.jp/top/detail/detail?gcode={gcode}"
 
 # Category label -> (English search keyword, patterns an item name must match)
 CATEGORIES = {
@@ -84,14 +86,14 @@ class Item:
     name_en: str
     name_ja: str
     status: str
-    price_jpy: int | None
-    full_price_jpy: int | None
+    price_jpy: int | None       # price you pay
+    full_price_jpy: int | None  # full price incl. tax (same as price_jpy when not discounted)
     release: str
     url: str
     is_new: bool = False
 
 
-# --------------------------------------------------------------------------- http
+# --------------------------------------------------------------------------- helpers
 
 def _get(url: str, **kw):
     last_exc = None
@@ -108,43 +110,11 @@ def _get(url: str, **kw):
     raise last_exc
 
 
-# --------------------------------------------------------------------------- amiami.com (English)
-
-def _status(p: dict) -> str | None:
-    """Return a status label, or None if the item cannot be ordered."""
-    if p.get("order_closed_flg") == 1:
-        return None
-    if p.get("condition_flg") == 1:  # pre-owned
-        return "Pre-owned" if INCLUDE_PREOWNED else None
-    if p.get("preorderitem") == 1:
-        return "Pre-order"
-    if p.get("list_backorder_available") == 1:
-        return "Back-order"
-    return "In stock"
-
-
-def search_en(keyword: str) -> list[dict]:
-    items, page, total = [], 1, None
-    while True:
-        r = _get(
-            API_URL,
-            headers=API_HEADERS,
-            params={"s_keywords": keyword, "pagecnt": page, "pagemax": PER_PAGE, "lang": "eng"},
-        )
-        try:
-            data = r.json()
-        except ValueError:
-            raise BlockedError("amiami.com API did not return JSON (probably a Cloudflare challenge)")
-        if total is None:
-            total = int(data.get("search_result", {}).get("total_results", 0))
-        batch = data.get("items") or []
-        items.extend(batch)
-        for b in batch:
-            DEBUG_RAW["search"].setdefault(b.get("gcode", "?"), b)
-        if not batch or len(items) >= total:
-            return items
-        page += 1
-        time.sleep(1.5)
+def _json(r, what: str) -> dict:
+    try:
+        return r.json()
+    except ValueError:
+        raise BlockedError(f"{what} did not return JSON (probably a Cloudflare challenge)")
 
 
 def _int(v) -> int | None:
@@ -155,54 +125,11 @@ def _int(v) -> int | None:
         return None
 
 
-_LIST_KEY_RX = re.compile(r"list.?price|price.?list|teika|regular.?price|original.?price|msrp", re.I)
-
-
-def _list_price(p: dict, price: int | None = None) -> int | None:
-    """Full (list) price: known key names first, then any key that looks like a list price.
-    A value is only accepted if it is higher than the selling price (when that is known)."""
-    ok = lambda n: n and (price is None or n > price)
-    for key in LIST_PRICE_KEYS:
-        if ok(n := _int(p.get(key))):
-            return n
-    for key, v in p.items():
-        if _LIST_KEY_RX.search(key) and ok(n := _int(v)):
-            return n
-    return None
-
-
-def _flatten(d: dict, prefix: str = "") -> dict:
-    """{'item': {'list_price': 1}} -> {'item.list_price': 1} (for searching nested replies)."""
-    out = {}
-    for k, v in d.items():
-        if isinstance(v, dict):
-            out.update(_flatten(v, f"{prefix}{k}."))
-        else:
-            out[f"{prefix}{k}"] = v
-    return out
-
-
-_debug_printed = False
-# Raw AmiAmi replies, saved to results/debug_raw.json for troubleshooting (public product data only)
-DEBUG_RAW: dict = {"search": {}, "detail": {}}
-
-
-def fetch_detail_en(gcode: str) -> dict:
-    global _debug_printed
-    r = _get(DETAIL_API_URL, headers=API_HEADERS, params={"gcode": gcode, "lang": "eng"})
+def load_json(path: Path, default):
     try:
-        data = r.json()
-    except ValueError:
-        raise BlockedError("amiami.com item API did not return JSON")
-    DEBUG_RAW["detail"][gcode] = data
-    if not _debug_printed:  # once per run: show everything AmiAmi sent, for troubleshooting
-        _debug_printed = True
-        flat = {k: v for k, v in _flatten(data).items() if not isinstance(v, (list, str)) or len(str(v)) < 80}
-        print(f"[debug] item API reply for {gcode}: {json.dumps(flat, ensure_ascii=False, default=str)[:6000]}",
-              file=sys.stderr)
-    item = data.get("item") if isinstance(data.get("item"), dict) else None
-    # Fall back to the whole reply flattened, in case the fields are not under "item"
-    return item or {k.split(".")[-1]: v for k, v in _flatten(data).items()}
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
 
 
 def format_price(i: "Item", bold: bool = False) -> str:
@@ -218,120 +145,102 @@ def format_price(i: "Item", bold: bool = False) -> str:
     return now
 
 
-# --------------------------------------------------------------------------- amiami.jp (Japanese name)
+# --------------------------------------------------------------------------- AmiAmi API
 
-_SITE_SUFFIX = re.compile(r"\s*[|｜\-–]\s*(あみあみ|amiami).*$", re.I)
-
-
-def _decode(content: bytes) -> str:
-    m = re.search(rb'charset=["\']?([\w\-]+)', content[:2000], re.I)
-    for enc in ([m.group(1).decode()] if m else []) + ["utf-8", "cp932"]:
-        try:
-            return content.decode(enc)
-        except (LookupError, UnicodeDecodeError):
-            continue
-    return content.decode("utf-8", "replace")
-
-
-def fetch_name_ja(gcode: str) -> str:
-    """Read the Japanese product name from the amiami.jp product page."""
-    html = _decode(_get(DETAIL_URL_JP.format(gcode=gcode)).content)
-    if "Just a moment" in html[:3000]:
-        raise BlockedError("amiami.jp Cloudflare challenge")
-    for pat in (
-        r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)',
-        r'<h2[^>]*class=["\'][^"\']*heading_10[^"\']*["\'][^>]*>(.*?)</h2>',
-        r"<title>(.*?)</title>",
-    ):
-        m = re.search(pat, html, re.S | re.I)
-        if m:
-            name = re.sub(r"<[^>]+>", "", unescape(m.group(1))).strip()
-            name = _SITE_SUFFIX.sub("", name).strip()
-            if name and re.search(r"[぀-ヿ一-鿿]", name):
-                return name
-    return ""
+def _status(p: dict) -> str | None:
+    """Return a status label, or None if the item cannot be ordered."""
+    if p.get("order_closed_flg") == 1:
+        return None
+    if p.get("condition_flg") == 1:  # pre-owned
+        return "Pre-owned" if INCLUDE_PREOWNED else None
+    if p.get("preorderitem") == 1:
+        return "Pre-order (re-release)" if p.get("resale_flg") == 1 else "Pre-order"
+    if p.get("list_backorder_available") == 1:
+        return "Back-order"
+    return "In stock"
 
 
-def load_json(path: Path, default):
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
-        return default
+def search(keyword: str) -> list[dict]:
+    items, page, total = [], 1, None
+    while True:
+        data = _json(_get(SEARCH_API_URL, headers=API_HEADERS,
+                          params={"s_keywords": keyword, "pagecnt": page, "pagemax": PER_PAGE, "lang": "eng"}),
+                     "amiami.com search API")
+        if total is None:
+            total = int(data.get("search_result", {}).get("total_results", 0))
+        batch = data.get("items") or []
+        items.extend(batch)
+        if not batch or len(items) >= total:
+            return items
+        page += 1
+        time.sleep(1)
+
+
+def detail(gcode: str) -> dict:
+    data = _json(_get(DETAIL_API_URL, headers=API_HEADERS, params={"gcode": gcode, "lang": "eng"}),
+                 "amiami.com item API")
+    return data.get("item") or {}
 
 
 # --------------------------------------------------------------------------- main logic
 
 def collect() -> list[Item]:
-    ja_cache: dict[str, str] = load_json(JA_CACHE_FILE, {})
+    ja_names: dict[str, str] = load_json(JA_CACHE_FILE, {})
     found: dict[str, Item] = {}
 
     for category, (keyword, patterns) in CATEGORIES.items():
         rx = re.compile("|".join(patterns), re.I)
-        for p in search_en(keyword):
+        for p in search(keyword):
             gcode, name_en = p.get("gcode", ""), (p.get("gname") or "").strip()
             if not gcode or gcode in found or not rx.search(name_en):
                 continue
             status = _status(p)
             if status is None:
                 continue
-            price = _int(p.get("c_price_taxed")) or _int(p.get("min_price"))
-            if not found:  # once per run, for troubleshooting
-                print(f"[debug] search result fields for {gcode}: "
-                      f"{json.dumps(p, ensure_ascii=False, default=str)[:3000]}", file=sys.stderr)
             found[gcode] = Item(
                 category=category,
                 gcode=gcode,
                 name_en=name_en,
-                name_ja=ja_cache.get(gcode, ""),
+                name_ja=ja_names.get(gcode, ""),
                 status=status,
-                price_jpy=price,
-                full_price_jpy=_list_price(p, price),
-                release=(p.get("releasedate") or "")[:10],
+                price_jpy=_int(p.get("min_price")) or _int(p.get("c_price_taxed")),
+                full_price_jpy=_int(p.get("c_price_taxed")),
+                release=(p.get("releasedate") or "")[:7],   # original date; replaced below if possible
                 url=ORDER_URL_EN.format(gcode=gcode),
             )
-        time.sleep(1.5)
+        time.sleep(1)
 
-    # Full (list) price: the search results usually don't include it, so read the
-    # product's detail record (one request per available item).
+    # The product detail has the Japanese name and the CURRENT release date
+    # (the search shows the original date, e.g. 2015 for re-released items).
+    failed = 0
     for it in found.values():
-        if it.full_price_jpy:
-            continue
         try:
-            detail = fetch_detail_en(it.gcode)
+            d = detail(it.gcode)
         except Exception as exc:
-            print(f"[warn] {it.gcode}: could not read full price ({exc})", file=sys.stderr)
+            failed += 1
+            print(f"[warn] {it.gcode}: could not read product detail ({exc})", file=sys.stderr)
             continue
-        it.price_jpy = _int(detail.get("c_price_taxed")) or it.price_jpy
-        it.full_price_jpy = _list_price(detail, it.price_jpy)
-        fields = {k: v for k, v in detail.items() if re.search("price|discount|rate|teika|sale", k, re.I)}
-        print(f"[info] {it.gcode} price fields: {fields} -> full price used: {it.full_price_jpy}", file=sys.stderr)
-        time.sleep(1.5)
-
-    # Fill in missing Japanese names (only items not cached yet -> few requests)
-    jp_blocked = False
-    for it in found.values():
-        if it.name_ja or jp_blocked:
-            continue
-        try:
-            it.name_ja = fetch_name_ja(it.gcode)
-            if it.name_ja:
-                ja_cache[it.gcode] = it.name_ja
-        except BlockedError as exc:
-            print(f"[warn] Japanese names unavailable this run: {exc}", file=sys.stderr)
-            jp_blocked = True
-        except Exception as exc:
-            print(f"[warn] {it.gcode}: could not read Japanese name ({exc})", file=sys.stderr)
-        time.sleep(1.5)
+        finally:
+            time.sleep(1)
+        if (ja := (d.get("sname_simple_j") or "").strip()):
+            ja_names.setdefault(it.gcode, ja)          # a name you typed in by hand wins
+            it.name_ja = ja_names[it.gcode]
+        it.price_jpy = _int(d.get("price")) or it.price_jpy
+        it.full_price_jpy = _int(d.get("c_price_taxed")) or it.full_price_jpy
+        it.release = (d.get("releasedate") or it.release).strip()
+    if failed:
+        print(f"[warn] product detail failed for {failed} item(s); used search data instead", file=sys.stderr)
 
     JA_CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    JA_CACHE_FILE.write_text(json.dumps(ja_cache, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    JA_CACHE_FILE.write_text(json.dumps(ja_names, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+                             encoding="utf-8")
 
     order = list(CATEGORIES)
     return sorted(found.values(), key=lambda i: (order.index(i.category), i.name_en.lower()))
 
 
 def render_markdown(items: list[Item], checked_at: str) -> str:
-    lines = [f"# AmiAmi – Dragon Quest metal figures available", "", f"Checked: {checked_at} (Bangkok time)", ""]
+    lines = ["# AmiAmi – Dragon Quest metal figures available", "", f"Checked: {checked_at} (Bangkok time)", ""]
     for category in CATEGORIES:
         group = [i for i in items if i.category == category]
         lines += [f"## {category} ({len(group)})", ""]
@@ -472,10 +381,7 @@ def main() -> int:
         }]}, ping=os.getenv("DISCORD_PING_ON_ERROR", "1") == "1")
         return 2
 
-    RESULTS_DIR.mkdir(exist_ok=True)
-    (RESULTS_DIR / "debug_raw.json").write_text(
-        json.dumps({"checked_at": checked_at, **DEBUG_RAW}, ensure_ascii=False, indent=1, default=str) + "\n",
-        encoding="utf-8")
+    (RESULTS_DIR / "debug_raw.json").unlink(missing_ok=True)  # remove old troubleshooting file
 
     previous = {d["gcode"] for d in load_json(RESULTS_DIR / "latest.json", {}).get("items", [])}
     for it in items:
