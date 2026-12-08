@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36038376/README.md)
 # AmiAmi Metallic Gallery checker
 
 Checks AmiAmi for Dragon Quest metal figures that can be **bought or pre-ordered right now**, three times a day.
@@ -84,13 +83,17 @@ Optional repository **variables** (Settings → Secrets and variables → Action
 
 ## Japanese names
 
-The English data comes from amiami.com. The Japanese name comes from the same product on amiami.jp, which uses the same product code. Names that have been found are saved in `data/ja_names.json`, so each item is only looked up once. If amiami.jp refuses a lookup, the report shows *(Japanese name not found)*. You can then type the name into `data/ja_names.json` yourself:
+The Japanese name comes from AmiAmi's own product record, so it fills in automatically. Names are saved in `data/ja_names.json`. To change one, edit that file; a name you typed in yourself is never overwritten:
 
 ```json
 {
-  "FIGURE-123456": "ドラゴンクエスト メタリックモンスターズギャラリー スライム"
+  "GOODS-04558831": "ドラゴンクエスト メタリックモンスターズギャラリー ゾーマ ～闇の衣バージョン～"
 }
 ```
+
+## Prices
+
+Shown the same way as on amiami.com: `6,430 JPY (8,580 JPY : Save 2,150 JPY)`. That is the price you pay, the full price incl. tax, and the saving. Items without a discount show just the price.
 
 ## If AmiAmi blocks GitHub
 
