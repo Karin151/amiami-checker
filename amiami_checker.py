@@ -47,6 +47,9 @@ PER_PAGE = 30
 IMPERSONATE = "chrome"
 
 ORDER_URL_EN = "https://www.amiami.com/eng/detail/?gcode={gcode}"
+DETAIL_API_URL = "https://api.amiami.com/api/v1.0/item"
+# Field names AmiAmi may use for the full / list price (first one found wins)
+LIST_PRICE_KEYS = ("list_price", "c_list_price_taxed", "list_price_taxed", "price_list", "teika")
 DETAIL_URL_JP = "https://www.amiami.jp/top/detail/detail?gcode={gcode}"
 
 # Category label -> (English search keyword, patterns an item name must match)
@@ -82,6 +85,7 @@ class Item:
     name_ja: str
     status: str
     price_jpy: int | None
+    full_price_jpy: int | None
     release: str
     url: str
     is_new: bool = False
@@ -139,6 +143,44 @@ def search_en(keyword: str) -> list[dict]:
             return items
         page += 1
         time.sleep(1.5)
+
+
+def _int(v) -> int | None:
+    try:
+        n = int(float(str(v).replace(",", "")))
+        return n if n > 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
+def _list_price(p: dict) -> int | None:
+    for key in LIST_PRICE_KEYS:
+        if (n := _int(p.get(key))):
+            return n
+    return None
+
+
+def fetch_detail_en(gcode: str) -> dict:
+    r = _get(DETAIL_API_URL, headers=API_HEADERS, params={"gcode": gcode, "lang": "eng"})
+    try:
+        data = r.json()
+    except ValueError:
+        raise BlockedError("amiami.com item API did not return JSON")
+    return data.get("item") or {}
+
+
+def format_price(i: "Item", bold: bool = False) -> str:
+    """'¥7,020 (Full Price ¥7,800 : Save by ¥780 · 10%)' or just '¥2,530' when not discounted."""
+    if not i.price_jpy:
+        return "-"
+    now = f"¥{i.price_jpy:,}"
+    now = f"**{now}**" if bold else now
+    full = i.full_price_jpy
+    if full and full > i.price_jpy:
+        save = full - i.price_jpy
+        pct = round(save * 100 / full)
+        return f"{now} (Full Price ¥{full:,} : Save by ¥{save:,} · {pct}%)"
+    return now
 
 
 # --------------------------------------------------------------------------- amiami.jp (Japanese name)
@@ -203,10 +245,27 @@ def collect() -> list[Item]:
                 name_en=name_en,
                 name_ja=ja_cache.get(gcode, ""),
                 status=status,
-                price_jpy=p.get("c_price_taxed") or p.get("min_price"),
+                price_jpy=_int(p.get("c_price_taxed")) or _int(p.get("min_price")),
+                full_price_jpy=_list_price(p),
                 release=(p.get("releasedate") or "")[:10],
                 url=ORDER_URL_EN.format(gcode=gcode),
             )
+        time.sleep(1.5)
+
+    # Full (list) price: the search results usually don't include it, so read the
+    # product's detail record (one request per available item).
+    for it in found.values():
+        if it.full_price_jpy:
+            continue
+        try:
+            detail = fetch_detail_en(it.gcode)
+        except Exception as exc:
+            print(f"[warn] {it.gcode}: could not read full price ({exc})", file=sys.stderr)
+            continue
+        it.full_price_jpy = _list_price(detail)
+        it.price_jpy = _int(detail.get("c_price_taxed")) or it.price_jpy
+        fields = {k: v for k, v in detail.items() if re.search("price|discount", k, re.I)}
+        print(f"[info] {it.gcode} price fields: {fields}", file=sys.stderr)
         time.sleep(1.5)
 
     # Fill in missing Japanese names (only items not cached yet -> few requests)
@@ -241,7 +300,7 @@ def render_markdown(items: list[Item], checked_at: str) -> str:
             lines += ["_Nothing available right now._", ""]
             continue
         for i in group:
-            price = f"¥{i.price_jpy:,}" if isinstance(i.price_jpy, int) else "-"
+            price = format_price(i)
             new = "🆕 " if i.is_new else ""
             lines.append(f"- {new}**{i.name_en}**")
             lines.append(f"  - 🇯🇵 {i.name_ja or '(Japanese name not found)'}")
@@ -302,7 +361,7 @@ def _discord_post(payload: dict, ping: bool = False) -> None:
 
 
 def _discord_line(i: Item) -> str:
-    price = f"¥{i.price_jpy:,}" if isinstance(i.price_jpy, int) else "-"
+    price = format_price(i, bold=True)
     name = i.name_en.replace("[", "(").replace("]", ")")
     new = "🆕 " if i.is_new else ""
     release = f" · {i.release}" if i.release else ""
