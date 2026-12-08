@@ -1,0 +1,189 @@
+# AmiAmi – Dragon Quest metal figures available
+
+Checked: 2026-12-08 20:18 (Bangkok time)
+
+## Metallic Monsters (32)
+
+- **Dragon Quest (Dragon Warrior) Metallic Monsters Gallery Soul of Baramos**
+  - 🇯🇵 (Japanese name not found)
+  - In stock · ¥7,920 · release 2025-01-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04540103
+- **Dragon Quest (Dragon Warrior) Metallic Monsters Gallery Zoma -Shroud of Shadows Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥8,580 · release 2025-03-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04558831
+- **Dragon Quest Metallic Monsters Gallery Babble**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥1,980 · release 2023-04-30
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04317208
+- **Dragon Quest Metallic Monsters Gallery Darkonium Slime**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,520 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04884219
+- **Dragon Quest Metallic Monsters Gallery Dragon -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥5,500 · release 2026-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782174
+- **Dragon Quest Metallic Monsters Gallery Dragonlord**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥8,580 · release 2020-01-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-00352563
+- **Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥9,130 · release 2026-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782176
+- **Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥8,030 · release 2026-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782175
+- **Dragon Quest Metallic Monsters Gallery Gold Slime**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,520 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04884218
+- **Dragon Quest Metallic Monsters Gallery Great Dragon**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥6,820 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04884223
+- **Dragon Quest Metallic Monsters Gallery Killing Machine**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥5,500 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04857503
+- **Dragon Quest Metallic Monsters Gallery King Slime**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,520 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04857507
+- **Dragon Quest Metallic Monsters Gallery King Slime -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,190 · release 2026-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782172
+- **Dragon Quest Metallic Monsters Gallery King Slime -Erdrick Blue Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,850 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04884217
+- **Dragon Quest Metallic Monsters Gallery Metabble**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥1,980 · release 2023-04-30
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04317209
+- **Dragon Quest Metallic Monsters Gallery Metabble -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥2,530 · release 2026-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782173
+- **Dragon Quest Metallic Monsters Gallery Metabble L**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥4,070 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04857506
+- **Dragon Quest Metallic Monsters Gallery Metal Dragon**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥5,940 · release 2024-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04477641
+- **Dragon Quest Metallic Monsters Gallery Metal King**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,520 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04857508
+- **Dragon Quest Metallic Monsters Gallery Metal Rider**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,520 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04884222
+- **Dragon Quest Metallic Monsters Gallery Metal Slime**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥1,980 · release 2023-04-30
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04317207
+- **Dragon Quest Metallic Monsters Gallery Orgodemir**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥9,350 · release 2026-02-28
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04701843
+- **Dragon Quest Metallic Monsters Gallery Overkilling Machine**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥6,380 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04857504
+- **Dragon Quest Metallic Monsters Gallery Sidoh (Green Version)**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥8,580 · release 2020-02-29
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-00352564
+- **Dragon Quest Metallic Monsters Gallery Slime**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥1,980 · release 2023-04-30
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04317206
+- **Dragon Quest Metallic Monsters Gallery Slime -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥2,530 · release 2026-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782171
+- **Dragon Quest Metallic Monsters Gallery Slime -Erdrick Blue Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥2,530 · release 2022-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04217443
+- **Dragon Quest Metallic Monsters Gallery Snooty Slime Knight**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,520 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04884221
+- **Dragon Quest Metallic Monsters Gallery Uberkilling Machine**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥6,380 · release 2027-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04857505
+- **Dragon Quest Metallic Monsters Gallery Warubou**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,850 · release 2023-10-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04401492
+- **Dragon Quest Metallic Monsters Gallery Watabou**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥3,850 · release 2023-10-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04401491
+- **Dragon Quest Metallic Monsters Gallery Zoma**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥8,580 · release 2020-04-30
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-00352565
+
+## Metallic Items (13)
+
+- **Dragon Quest - Metallic Items Gallery: Last Key**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥2,750 · release 2015-12-09
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-00056752
+- **Dragon Quest - Metallic Items Gallery: Magical Key**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥2,750 · release 2015-12-09
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-00056751
+- **Dragon Quest Metallic Items Gallery Magic Key**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥2,750 · release 2027-01-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04891234
+- **Dragon Quest Metallic Items Gallery Sage's Stone**
+  - 🇯🇵 (Japanese name not found)
+  - In stock · ¥3,520 · release 2025-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04588022
+- **Dragon Quest Metallic Items Gallery Special Erdrick's Armor & Erdrick's Helmet**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥9,900 · release 2025-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04588019
+- **Dragon Quest Metallic Items Gallery Special Erdrick's Armor & Erdrick's Helmet -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥9,900 · release 2026-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782178
+- **Dragon Quest Metallic Items Gallery Special Erdrick's Sword & Erdrick's Shield -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥6,600 · release 2026-07-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782177
+- **Dragon Quest Metallic Items Gallery Special Zenithian Armor & Zenithian Helmet**
+  - 🇯🇵 (Japanese name not found)
+  - In stock · ¥9,900 · release 2026-11-30
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04839751
+- **Dragon Quest Metallic Items Gallery Special Zenithian Armor & Zenithian Helmet -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - In stock · ¥9,900 · release 2026-11-30
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04839752
+- **Dragon Quest Metallic Items Gallery Special Zenithian Sword & Zenithian Shield -40th Anniversary Version-**
+  - 🇯🇵 (Japanese name not found)
+  - In stock · ¥7,480 · release 2026-11-30
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04839753
+- **Dragon Quest Metallic Items Gallery Thief's Key**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥2,750 · release 2027-01-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04891233
+- **Dragon Quest Metallic Items Gallery Treasure Chest**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥4,950 · release 2025-05-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04588020
+- **Dragon Quest Metallic Items Gallery Ultimate Key**
+  - 🇯🇵 (Japanese name not found)
+  - Pre-order · ¥2,750 · release 2027-01-31
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04891235
