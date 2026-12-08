@@ -1,189 +1,189 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-08 21:14 (Bangkok time)
+Checked: 2026-12-08 21:21 (Bangkok time)
 
 ## Metallic Monsters (32)
 
 - **Dragon Quest (Dragon Warrior) Metallic Monsters Gallery Soul of Baramos**
-  - 🇯🇵 (Japanese name not found)
-  - In stock · 7,920 JPY · release 2025-01-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー バラモスブロス
+  - In stock · 7,128 JPY (7,920 JPY : Save 792 JPY) · release Jan-2025
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04540103
 - **Dragon Quest (Dragon Warrior) Metallic Monsters Gallery Zoma -Shroud of Shadows Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 8,580 JPY · release 2025-03-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゾーマ ～闇の衣バージョン～
+  - Pre-order (re-release) · 6,430 JPY (8,580 JPY : Save 2,150 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04558831
 - **Dragon Quest Metallic Monsters Gallery Babble**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 1,980 JPY · release 2023-04-30
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー バブルスライム
+  - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04317208
 - **Dragon Quest Metallic Monsters Gallery Darkonium Slime**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,520 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー スライムマデュラ
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884219
 - **Dragon Quest Metallic Monsters Gallery Dragon -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 5,500 JPY · release 2026-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ドラゴン ～40周年記念バージョン～
+  - Pre-order (re-release) · 4,120 JPY (5,500 JPY : Save 1,380 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782174
 - **Dragon Quest Metallic Monsters Gallery Dragonlord**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 8,580 JPY · release 2020-01-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー 竜王
+  - Pre-order (re-release) · 6,430 JPY (8,580 JPY : Save 2,150 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-00352563
 - **Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 9,130 JPY · release 2026-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー 竜王 ～40周年記念バージョン～
+  - Pre-order (re-release) · 6,840 JPY (9,130 JPY : Save 2,290 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782176
 - **Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 8,030 JPY · release 2026-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー りゅうおう ～40周年記念バージョン～
+  - Pre-order (re-release) · 6,020 JPY (8,030 JPY : Save 2,010 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782175
 - **Dragon Quest Metallic Monsters Gallery Gold Slime**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,520 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゴールデンスライム
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884218
 - **Dragon Quest Metallic Monsters Gallery Great Dragon**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 6,820 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー グレイトドラゴン
+  - Pre-order (re-release) · 5,110 JPY (6,820 JPY : Save 1,710 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884223
 - **Dragon Quest Metallic Monsters Gallery Killing Machine**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 5,500 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キラーマシン
+  - Pre-order (re-release) · 4,120 JPY (5,500 JPY : Save 1,380 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857503
 - **Dragon Quest Metallic Monsters Gallery King Slime**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,520 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キングスライム
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857507
 - **Dragon Quest Metallic Monsters Gallery King Slime -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,190 JPY · release 2026-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キングスライム ～40周年記念バージョン～
+  - Pre-order (re-release) · 2,390 JPY (3,190 JPY : Save 800 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782172
 - **Dragon Quest Metallic Monsters Gallery King Slime -Erdrick Blue Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,850 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キングスライム ～ロトブルーバージョン～
+  - Pre-order (re-release) · 2,880 JPY (3,850 JPY : Save 970 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884217
 - **Dragon Quest Metallic Monsters Gallery Metabble**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 1,980 JPY · release 2023-04-30
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー はぐれメタル
+  - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04317209
 - **Dragon Quest Metallic Monsters Gallery Metabble -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 2,530 JPY · release 2026-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー はぐれメタル ～40周年記念バージョン～
+  - Pre-order (re-release) · 1,890 JPY (2,530 JPY : Save 640 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782173
 - **Dragon Quest Metallic Monsters Gallery Metabble L**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 4,070 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー はぐれメタル L
+  - Pre-order (re-release) · 3,050 JPY (4,070 JPY : Save 1,020 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857506
 - **Dragon Quest Metallic Monsters Gallery Metal Dragon**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 5,940 JPY · release 2024-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー メタルドラゴン
+  - Pre-order (re-release) · 4,450 JPY (5,940 JPY : Save 1,490 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04477641
 - **Dragon Quest Metallic Monsters Gallery Metal King**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,520 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー メタルキング
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857508
 - **Dragon Quest Metallic Monsters Gallery Metal Rider**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,520 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー メタルライダー
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884222
 - **Dragon Quest Metallic Monsters Gallery Metal Slime**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 1,980 JPY · release 2023-04-30
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー メタルスライム
+  - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04317207
 - **Dragon Quest Metallic Monsters Gallery Orgodemir**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 9,350 JPY · release 2026-02-28
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー オルゴ・デミーラ
+  - Pre-order (re-release) · 7,010 JPY (9,350 JPY : Save 2,340 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04701843
 - **Dragon Quest Metallic Monsters Gallery Overkilling Machine**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 6,380 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キラーマシン2
+  - Pre-order (re-release) · 4,780 JPY (6,380 JPY : Save 1,600 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857504
 - **Dragon Quest Metallic Monsters Gallery Sidoh (Green Version)**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 8,580 JPY · release 2020-02-29
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー シドー (緑バージョン)
+  - Pre-order (re-release) · 6,430 JPY (8,580 JPY : Save 2,150 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-00352564
 - **Dragon Quest Metallic Monsters Gallery Slime**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 1,980 JPY · release 2023-04-30
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー スライム
+  - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04317206
 - **Dragon Quest Metallic Monsters Gallery Slime -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 2,530 JPY · release 2026-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー スライム ～40周年記念バージョン～
+  - Pre-order (re-release) · 1,890 JPY (2,530 JPY : Save 640 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782171
 - **Dragon Quest Metallic Monsters Gallery Slime -Erdrick Blue Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 2,530 JPY · release 2022-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー スライム ～ロトブルーバージョン～
+  - Pre-order (re-release) · 1,890 JPY (2,530 JPY : Save 640 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04217443
 - **Dragon Quest Metallic Monsters Gallery Snooty Slime Knight**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,520 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ハートナイト
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884221
 - **Dragon Quest Metallic Monsters Gallery Uberkilling Machine**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 6,380 JPY · release 2027-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キラーマジンガ
+  - Pre-order (re-release) · 4,780 JPY (6,380 JPY : Save 1,600 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857505
 - **Dragon Quest Metallic Monsters Gallery Warubou**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,850 JPY · release 2023-10-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ワルぼう
+  - Pre-order (re-release) · 2,880 JPY (3,850 JPY : Save 970 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04401492
 - **Dragon Quest Metallic Monsters Gallery Watabou**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 3,850 JPY · release 2023-10-31
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー わたぼう
+  - Pre-order (re-release) · 2,880 JPY (3,850 JPY : Save 970 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04401491
 - **Dragon Quest Metallic Monsters Gallery Zoma**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 8,580 JPY · release 2020-04-30
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゾーマ
+  - Pre-order (re-release) · 6,430 JPY (8,580 JPY : Save 2,150 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-00352565
 
 ## Metallic Items (13)
 
 - **Dragon Quest - Metallic Items Gallery: Last Key**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 2,750 JPY · release 2015-12-09
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー さいごのかぎ
+  - Pre-order (re-release) · 1,920 JPY (2,750 JPY : Save 830 JPY) · release Jan-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-00056752
 - **Dragon Quest - Metallic Items Gallery: Magical Key**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 2,750 JPY · release 2015-12-09
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー まほうのかぎ
+  - Pre-order (re-release) · 1,920 JPY (2,750 JPY : Save 830 JPY) · release Jan-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-00056751
 - **Dragon Quest Metallic Items Gallery Magic Key**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 2,750 JPY · release 2027-01-31
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー 魔法の鍵
+  - Pre-order · 2,060 JPY (2,750 JPY : Save 690 JPY) · release Jan-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04891234
 - **Dragon Quest Metallic Items Gallery Sage's Stone**
-  - 🇯🇵 (Japanese name not found)
-  - In stock · 3,520 JPY · release 2025-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー けんじゃのいし
+  - In stock · 2,810 JPY (3,520 JPY : Save 710 JPY) · release May-2025
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04588022
 - **Dragon Quest Metallic Items Gallery Special Erdrick's Armor & Erdrick's Helmet**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 9,900 JPY · release 2025-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー スペシャル ロトの鎧＆ロトの兜
+  - Pre-order (re-release) · 7,420 JPY (9,900 JPY : Save 2,480 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04588019
 - **Dragon Quest Metallic Items Gallery Special Erdrick's Armor & Erdrick's Helmet -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 9,900 JPY · release 2026-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル ロトの鎧＆ロトの兜 ～40周年記念バージョン～
+  - Pre-order (re-release) · 7,420 JPY (9,900 JPY : Save 2,480 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782178
 - **Dragon Quest Metallic Items Gallery Special Erdrick's Sword & Erdrick's Shield -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 6,600 JPY · release 2026-07-31
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル ロトの剣＆ロトの盾 ～40周年記念バージョン～
+  - Pre-order (re-release) · 4,950 JPY (6,600 JPY : Save 1,650 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782177
 - **Dragon Quest Metallic Items Gallery Special Zenithian Armor & Zenithian Helmet**
-  - 🇯🇵 (Japanese name not found)
-  - In stock · 9,900 JPY · release 2026-11-30
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル 天空の鎧＆天空の兜
+  - In stock · 8,910 JPY (9,900 JPY : Save 990 JPY) · release Nov-2026
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04839751
 - **Dragon Quest Metallic Items Gallery Special Zenithian Armor & Zenithian Helmet -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - In stock · 9,900 JPY · release 2026-11-30
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル 天空の鎧＆天空の兜 ～40周年バージョン～
+  - In stock · 7,420 JPY (9,900 JPY : Save 2,480 JPY) · release Nov-2026
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04839752
 - **Dragon Quest Metallic Items Gallery Special Zenithian Sword & Zenithian Shield -40th Anniversary Version-**
-  - 🇯🇵 (Japanese name not found)
-  - In stock · 7,480 JPY · release 2026-11-30
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル 天空の剣＆天空の盾 ～40周年バージョン～
+  - In stock · 6,732 JPY (7,480 JPY : Save 748 JPY) · release Nov-2026
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04839753
 - **Dragon Quest Metallic Items Gallery Thief's Key**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 2,750 JPY · release 2027-01-31
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー 盗賊の鍵
+  - Pre-order · 2,060 JPY (2,750 JPY : Save 690 JPY) · release Jan-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04891233
 - **Dragon Quest Metallic Items Gallery Treasure Chest**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 4,950 JPY · release 2025-05-31
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー 宝箱
+  - Pre-order (re-release) · 3,710 JPY (4,950 JPY : Save 1,240 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04588020
 - **Dragon Quest Metallic Items Gallery Ultimate Key**
-  - 🇯🇵 (Japanese name not found)
-  - Pre-order · 2,750 JPY · release 2027-01-31
+  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー 最後の鍵
+  - Pre-order · 2,060 JPY (2,750 JPY : Save 690 JPY) · release Jan-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04891235
