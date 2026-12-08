@@ -170,16 +170,15 @@ def fetch_detail_en(gcode: str) -> dict:
 
 
 def format_price(i: "Item", bold: bool = False) -> str:
-    """'¥7,020 (Full Price ¥7,800 : Save by ¥780 · 10%)' or just '¥2,530' when not discounted."""
+    """Same wording as amiami.com:
+    '6,430 JPY (8,580 JPY : Save 2,150 JPY)', or just '2,530 JPY' when not discounted."""
     if not i.price_jpy:
         return "-"
-    now = f"¥{i.price_jpy:,}"
+    now = f"{i.price_jpy:,} JPY"
     now = f"**{now}**" if bold else now
     full = i.full_price_jpy
     if full and full > i.price_jpy:
-        save = full - i.price_jpy
-        pct = round(save * 100 / full)
-        return f"{now} (Full Price ¥{full:,} : Save by ¥{save:,} · {pct}%)"
+        return f"{now} ({full:,} JPY : Save {full - i.price_jpy:,} JPY)"
     return now
 
 
