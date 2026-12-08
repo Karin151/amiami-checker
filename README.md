@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36038376/README.md)
 # AmiAmi Metallic Gallery checker
 
 Checks AmiAmi for Dragon Quest metal figures that can be **bought or pre-ordered right now**, three times a day.
@@ -59,6 +60,18 @@ Fine-grained tokens expire. When yours expires the jobs fail with 401, so create
   1. In Discord, open the channel → ⚙️ Edit Channel → **Integrations → Webhooks → New Webhook**, then **Copy Webhook URL**. You need *Manage Webhooks* permission on the server.
   2. In GitHub, go to the repo → Settings → Secrets and variables → Actions → **New repository secret**. Name: `DISCORD_WEBHOOK_URL`, value: the URL you copied.
   3. Treat the webhook URL like a password: anyone who has it can post in that channel.
+* **Discord notifications:**
+  * When products are available, the post **@mentions you**, so you get a notification.
+  * When nothing is available, the post is **silent**: it stays in the channel without a sound or push notification.
+  * If a run is blocked, the warning also mentions you. Set the variable `DISCORD_PING_ON_ERROR` = `0` to make it silent.
+
+  Setup:
+  1. Discord → User Settings → Advanced → turn on **Developer Mode**.
+  2. Right-click your own name → **Copy User ID**. It's a long number.
+  3. In GitHub, go to the repo → Settings → Secrets and variables → Actions → **Variables** tab → New repository variable. Name: `DISCORD_USER_ID`, value: the number.
+  4. Optional: set the channel's notification setting to **Only @mentions**.
+
+  To ping a role instead of yourself, use `DISCORD_ROLE_ID` (right-click the role → Copy Role ID).
 * **Telegram** (optional): secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 
 Optional repository **variables** (Settings → Secrets and variables → Actions → Variables):
