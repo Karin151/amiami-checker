@@ -37,6 +37,9 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_USER_ID: ${{ vars.DISCORD_USER_ID }}
+          DISCORD_ROLE_ID: ${{ vars.DISCORD_ROLE_ID }}
+          DISCORD_PING_ON_ERROR: ${{ vars.DISCORD_PING_ON_ERROR || '1' }}
           NOTIFY_MODE: ${{ vars.NOTIFY_MODE || 'all' }}
           INCLUDE_PREOWNED: ${{ vars.INCLUDE_PREOWNED || '0' }}
         run: python amiami_checker.py
