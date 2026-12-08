@@ -139,6 +139,8 @@ def search_en(keyword: str) -> list[dict]:
             total = int(data.get("search_result", {}).get("total_results", 0))
         batch = data.get("items") or []
         items.extend(batch)
+        for b in batch:
+            DEBUG_RAW["search"].setdefault(b.get("gcode", "?"), b)
         if not batch or len(items) >= total:
             return items
         page += 1
@@ -181,6 +183,8 @@ def _flatten(d: dict, prefix: str = "") -> dict:
 
 
 _debug_printed = False
+# Raw AmiAmi replies, saved to results/debug_raw.json for troubleshooting (public product data only)
+DEBUG_RAW: dict = {"search": {}, "detail": {}}
 
 
 def fetch_detail_en(gcode: str) -> dict:
@@ -190,6 +194,7 @@ def fetch_detail_en(gcode: str) -> dict:
         data = r.json()
     except ValueError:
         raise BlockedError("amiami.com item API did not return JSON")
+    DEBUG_RAW["detail"][gcode] = data
     if not _debug_printed:  # once per run: show everything AmiAmi sent, for troubleshooting
         _debug_printed = True
         flat = {k: v for k, v in _flatten(data).items() if not isinstance(v, (list, str)) or len(str(v)) < 80}
@@ -466,6 +471,11 @@ def main() -> int:
             "color": 0xE11D48,
         }]}, ping=os.getenv("DISCORD_PING_ON_ERROR", "1") == "1")
         return 2
+
+    RESULTS_DIR.mkdir(exist_ok=True)
+    (RESULTS_DIR / "debug_raw.json").write_text(
+        json.dumps({"checked_at": checked_at, **DEBUG_RAW}, ensure_ascii=False, indent=1, default=str) + "\n",
+        encoding="utf-8")
 
     previous = {d["gcode"] for d in load_json(RESULTS_DIR / "latest.json", {}).get("items", [])}
     for it in items:
