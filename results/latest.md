@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-08 20:34 (Bangkok time)
+Checked: 2026-12-08 20:38 (Bangkok time)
 
 ## Metallic Monsters (32)
 
