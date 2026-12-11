@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-11 15:00 (Bangkok time)
+Checked: 2026-12-11 20:00 (Bangkok time)
 
 ## Metallic Monsters (31)
 
@@ -161,7 +161,7 @@ Checked: 2026-12-11 15:00 (Bangkok time)
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782177
 - **Dragon Quest Metallic Items Gallery Special Zenithian Armor & Zenithian Helmet**
   - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル 天空の鎧＆天空の兜
-  - In stock · 8,410 JPY (9,900 JPY : Save 1,490 JPY) · release Nov-2026
+  - In stock · 8,910 JPY (9,900 JPY : Save 990 JPY) · release Nov-2026
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04839751
 - **Dragon Quest Metallic Items Gallery Special Zenithian Armor & Zenithian Helmet -40th Anniversary Version-**
   - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル 天空の鎧＆天空の兜 ～40周年バージョン～
