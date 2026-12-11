@@ -1,13 +1,9 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-10 20:00 (Bangkok time)
+Checked: 2026-12-11 09:00 (Bangkok time)
 
-## Metallic Monsters (32)
+## Metallic Monsters (31)
 
-- **Dragon Quest (Dragon Warrior) Metallic Monsters Gallery Soul of Baramos**
-  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー バラモスブロス
-  - In stock · 7,128 JPY (7,920 JPY : Save 792 JPY) · release Jan-2025
-  - https://www.amiami.com/eng/detail/?gcode=GOODS-04540103
 - **Dragon Quest (Dragon Warrior) Metallic Monsters Gallery Zoma -Shroud of Shadows Version-**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゾーマ ～闇の衣バージョン～
   - Pre-order (re-release) · 6,430 JPY (8,580 JPY : Save 2,150 JPY) · release May-2027
