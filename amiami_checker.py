@@ -372,13 +372,20 @@ def main() -> int:
         msg = (f"AmiAmi blocked the request ({exc}). This usually means the runner's IP is "
                "a data-centre IP – see README 'If AmiAmi blocks GitHub' section.")
         print(f"::error::{msg}" if os.getenv("GITHUB_ACTIONS") else msg, file=sys.stderr)
-        _discord_post({"embeds": [{
-            "title": "⚠️ AmiAmi check failed",
-            "description": f"{checked_at} (Bangkok)\nAmiAmi blocked the request: `{exc}`\n"
-                           "The list could not be checked this time. If this keeps happening, "
-                           "use a self-hosted runner (see README).",
-            "color": 0xE11D48,
-        }]}, ping=os.getenv("DISCORD_PING_ON_ERROR", "1") == "1")
+        # The workflow retries on a fresh GitHub server; only the last attempt posts to Discord.
+        attempt, attempts = os.getenv("ATTEMPT", "1"), os.getenv("ATTEMPTS", "1")
+        if attempt == attempts:
+            _discord_post({"embeds": [{
+                "title": "⚠️ AmiAmi check failed",
+                "description": f"{checked_at} (Bangkok)\nAmiAmi blocked the request: `{exc}`\n"
+                               f"Tried {attempts} time(s) on different GitHub servers. The list could "
+                               "not be checked this time. If this keeps happening, use a self-hosted "
+                               "runner (see README).",
+                "color": 0xE11D48,
+            }]}, ping=os.getenv("DISCORD_PING_ON_ERROR", "1") == "1")
+        else:
+            print(f"Attempt {attempt}/{attempts} blocked; the workflow will retry on another server.",
+                  file=sys.stderr)
         return 2
 
     (RESULTS_DIR / "debug_raw.json").unlink(missing_ok=True)  # remove old troubleshooting file
