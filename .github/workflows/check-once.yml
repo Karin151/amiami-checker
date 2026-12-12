@@ -1,0 +1,69 @@
+# One check attempt. Called by amiami-check.yml (do not run this file directly).
+name: AmiAmi check attempt
+
+on:
+  workflow_call:
+    inputs:
+      attempt:
+        type: number
+        required: true
+      attempts:
+        type: number
+        required: true
+      wait_minutes:
+        type: number
+        default: 0
+    secrets:
+      DISCORD_WEBHOOK_URL:
+        required: false
+      TELEGRAM_BOT_TOKEN:
+        required: false
+      TELEGRAM_CHAT_ID:
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    # GitHub's runner by default. To use your own computer, set the repository
+    # variable RUNNER to "self-hosted" (Settings > Secrets and variables > Actions > Variables).
+    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 20
+    steps:
+      - name: Wait before retrying
+        if: inputs.wait_minutes > 0
+        run: sleep $(( ${{ inputs.wait_minutes }} * 60 ))
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check AmiAmi
+        env:
+          ATTEMPT: ${{ inputs.attempt }}
+          ATTEMPTS: ${{ inputs.attempts }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_USER_ID: ${{ vars.DISCORD_USER_ID }}
+          DISCORD_ROLE_ID: ${{ vars.DISCORD_ROLE_ID }}
+          DISCORD_PING_ON_ERROR: ${{ vars.DISCORD_PING_ON_ERROR || '1' }}
+          NOTIFY_MODE: ${{ vars.NOTIFY_MODE || 'all' }}
+          INCLUDE_PREOWNED: ${{ vars.INCLUDE_PREOWNED || '0' }}
+        run: python amiami_checker.py
+
+      - name: Save results
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A results data
+          git diff --cached --quiet && exit 0
+          git commit -m "AmiAmi check $(TZ=Asia/Bangkok date '+%Y-%m-%d %H:%M')"
+          git pull --rebase -q && git push
