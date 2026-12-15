@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-15 15:04 (Bangkok time)
+Checked: 2026-12-15 20:00 (Bangkok time)
 
 ## Metallic Monsters (31)
 
@@ -10,7 +10,7 @@ Checked: 2026-12-15 15:04 (Bangkok time)
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04558831
 - **Dragon Quest Metallic Monsters Gallery Babble**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー バブルスライム
-  - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release 2023-04
+  - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04317208
 - **Dragon Quest Metallic Monsters Gallery Darkonium Slime**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー スライムマデュラ
