@@ -1,8 +1,8 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-18 09:00 (Bangkok time)
+Checked: 2026-12-18 15:00 (Bangkok time)
 
-## Metallic Monsters (31)
+## Metallic Monsters (38)
 
 - **Dragon Quest (Dragon Warrior) Metallic Monsters Gallery Zoma -Shroud of Shadows Version-**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゾーマ ～闇の衣バージョン～
@@ -12,6 +12,14 @@ Checked: 2026-12-18 09:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー バブルスライム
   - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04317208
+- 🆕 **Dragon Quest Metallic Monsters Gallery Bag o' laughs**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー わらいぶくろ
+  - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04924045
+- 🆕 **Dragon Quest Metallic Monsters Gallery Cosmo Candy**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー コスモキャンディ
+  - Pre-order · 1,980 JPY (2,640 JPY : Save 660 JPY) · release Aug-2027
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04924048
 - **Dragon Quest Metallic Monsters Gallery Darkonium Slime**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー スライムマデュラ
   - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
@@ -36,6 +44,10 @@ Checked: 2026-12-18 09:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゴールデンスライム
   - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884218
+- 🆕 **Dragon Quest Metallic Monsters Gallery Goodybag**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー おどるほうせき
+  - Pre-order · 2,880 JPY (3,850 JPY : Save 970 JPY) · release Aug-2027
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04924046
 - **Dragon Quest Metallic Monsters Gallery Great Dragon**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー グレイトドラゴン
   - Pre-order (re-release) · 5,110 JPY (6,820 JPY : Save 1,710 JPY) · release May-2027
@@ -56,6 +68,10 @@ Checked: 2026-12-18 09:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キングスライム ～ロトブルーバージョン～
   - Pre-order (re-release) · 2,880 JPY (3,850 JPY : Save 970 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884217
+- 🆕 **Dragon Quest Metallic Monsters Gallery Mage Momonja**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー メイジももんじゃ
+  - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04924050
 - **Dragon Quest Metallic Monsters Gallery Metabble**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー はぐれメタル
   - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release May-2027
@@ -92,6 +108,14 @@ Checked: 2026-12-18 09:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キラーマシン2
   - Pre-order (re-release) · 4,780 JPY (6,380 JPY : Save 1,600 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857504
+- 🆕 **Dragon Quest Metallic Monsters Gallery Platypunk**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ももんじゃ
+  - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04924049
+- 🆕 **Dragon Quest Metallic Monsters Gallery Platypunk the Sage**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー セージももんじゃ
+  - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04924051
 - **Dragon Quest Metallic Monsters Gallery Sidoh (Green Version)**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー シドー (緑バージョン)
   - Pre-order (re-release) · 6,430 JPY (8,580 JPY : Save 2,150 JPY) · release May-2027
@@ -112,6 +136,10 @@ Checked: 2026-12-18 09:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ハートナイト
   - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884221
+- 🆕 **Dragon Quest Metallic Monsters Gallery Sugarstar Slime**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー こんぺいとう
+  - Pre-order · 1,980 JPY (2,640 JPY : Save 660 JPY) · release Aug-2027
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04924047
 - **Dragon Quest Metallic Monsters Gallery Uberkilling Machine**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キラーマジンガ
   - Pre-order (re-release) · 4,780 JPY (6,380 JPY : Save 1,600 JPY) · release May-2027
