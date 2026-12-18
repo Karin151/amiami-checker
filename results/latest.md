@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-18 15:00 (Bangkok time)
+Checked: 2026-12-18 20:00 (Bangkok time)
 
 ## Metallic Monsters (38)
 
@@ -12,11 +12,11 @@ Checked: 2026-12-18 15:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー バブルスライム
   - Pre-order (re-release) · 1,480 JPY (1,980 JPY : Save 500 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04317208
-- 🆕 **Dragon Quest Metallic Monsters Gallery Bag o' laughs**
+- **Dragon Quest Metallic Monsters Gallery Bag o' laughs**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー わらいぶくろ
   - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924045
-- 🆕 **Dragon Quest Metallic Monsters Gallery Cosmo Candy**
+- **Dragon Quest Metallic Monsters Gallery Cosmo Candy**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー コスモキャンディ
   - Pre-order · 1,980 JPY (2,640 JPY : Save 660 JPY) · release Aug-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924048
@@ -44,7 +44,7 @@ Checked: 2026-12-18 15:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゴールデンスライム
   - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884218
-- 🆕 **Dragon Quest Metallic Monsters Gallery Goodybag**
+- **Dragon Quest Metallic Monsters Gallery Goodybag**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー おどるほうせき
   - Pre-order · 2,880 JPY (3,850 JPY : Save 970 JPY) · release Aug-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924046
@@ -68,7 +68,7 @@ Checked: 2026-12-18 15:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キングスライム ～ロトブルーバージョン～
   - Pre-order (re-release) · 2,880 JPY (3,850 JPY : Save 970 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884217
-- 🆕 **Dragon Quest Metallic Monsters Gallery Mage Momonja**
+- **Dragon Quest Metallic Monsters Gallery Mage Momonja**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー メイジももんじゃ
   - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924050
@@ -108,11 +108,11 @@ Checked: 2026-12-18 15:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー キラーマシン2
   - Pre-order (re-release) · 4,780 JPY (6,380 JPY : Save 1,600 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857504
-- 🆕 **Dragon Quest Metallic Monsters Gallery Platypunk**
+- **Dragon Quest Metallic Monsters Gallery Platypunk**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ももんじゃ
   - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924049
-- 🆕 **Dragon Quest Metallic Monsters Gallery Platypunk the Sage**
+- **Dragon Quest Metallic Monsters Gallery Platypunk the Sage**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー セージももんじゃ
   - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924051
@@ -136,7 +136,7 @@ Checked: 2026-12-18 15:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ハートナイト
   - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884221
-- 🆕 **Dragon Quest Metallic Monsters Gallery Sugarstar Slime**
+- **Dragon Quest Metallic Monsters Gallery Sugarstar Slime**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー こんぺいとう
   - Pre-order · 1,980 JPY (2,640 JPY : Save 660 JPY) · release Aug-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924047
