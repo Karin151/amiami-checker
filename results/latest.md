@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-20 20:00 (Bangkok time)
+Checked: 2026-12-21 09:00 (Bangkok time)
 
 ## Metallic Monsters (38)
 
@@ -134,7 +134,7 @@ Checked: 2026-12-20 20:00 (Bangkok time)
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04217443
 - **Dragon Quest Metallic Monsters Gallery Snooty Slime Knight**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ハートナイト
-  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release 2027-05
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884221
 - **Dragon Quest Metallic Monsters Gallery Sugarstar Slime**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー こんぺいとう
@@ -181,7 +181,7 @@ Checked: 2026-12-20 20:00 (Bangkok time)
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04588019
 - **Dragon Quest Metallic Items Gallery Special Erdrick's Armor & Erdrick's Helmet -40th Anniversary Version-**
   - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル ロトの鎧＆ロトの兜 ～40周年記念バージョン～
-  - Pre-order (re-release) · 7,420 JPY (9,900 JPY : Save 2,480 JPY) · release 2026-07
+  - Pre-order (re-release) · 7,420 JPY (9,900 JPY : Save 2,480 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782178
 - **Dragon Quest Metallic Items Gallery Special Erdrick's Sword & Erdrick's Shield -40th Anniversary Version-**
   - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル ロトの剣＆ロトの盾 ～40周年記念バージョン～
