@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22 20:00",
+  "checked_at": "2026-12-23 09:00",
   "items": [
     {
       "category": "Metallic Monsters",
@@ -87,18 +87,6 @@
     },
     {
       "category": "Metallic Monsters",
-      "gcode": "GOODS-04782175",
-      "name_en": "Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-",
-      "name_ja": "ドラゴンクエスト メタリックモンスターズギャラリー りゅうおう ～40周年記念バージョン～",
-      "status": "Pre-order (re-release)",
-      "price_jpy": 6020,
-      "full_price_jpy": 8030,
-      "release": "Apr-2027",
-      "url": "https://www.amiami.com/eng/detail/?gcode=GOODS-04782175",
-      "is_new": false
-    },
-    {
-      "category": "Metallic Monsters",
       "gcode": "GOODS-04782176",
       "name_en": "Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-",
       "name_ja": "ドラゴンクエスト メタリックモンスターズギャラリー 竜王 ～40周年記念バージョン～",
@@ -107,6 +95,18 @@
       "full_price_jpy": 9130,
       "release": "Apr-2027",
       "url": "https://www.amiami.com/eng/detail/?gcode=GOODS-04782176",
+      "is_new": false
+    },
+    {
+      "category": "Metallic Monsters",
+      "gcode": "GOODS-04782175",
+      "name_en": "Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-",
+      "name_ja": "ドラゴンクエスト メタリックモンスターズギャラリー りゅうおう ～40周年記念バージョン～",
+      "status": "Pre-order (re-release)",
+      "price_jpy": 6020,
+      "full_price_jpy": 8030,
+      "release": "Apr-2027",
+      "url": "https://www.amiami.com/eng/detail/?gcode=GOODS-04782175",
       "is_new": false
     },
     {

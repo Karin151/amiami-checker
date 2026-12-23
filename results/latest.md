@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-22 20:00 (Bangkok time)
+Checked: 2026-12-23 09:00 (Bangkok time)
 
 ## Metallic Monsters (38)
 
@@ -33,13 +33,13 @@ Checked: 2026-12-22 20:00 (Bangkok time)
   - Pre-order (re-release) · 6,430 JPY (8,580 JPY : Save 2,150 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-00352563
 - **Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-**
-  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー りゅうおう ～40周年記念バージョン～
-  - Pre-order (re-release) · 6,020 JPY (8,030 JPY : Save 2,010 JPY) · release Apr-2027
-  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782175
-- **Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー 竜王 ～40周年記念バージョン～
   - Pre-order (re-release) · 6,840 JPY (9,130 JPY : Save 2,290 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782176
+- **Dragon Quest Metallic Monsters Gallery Dragonlord -40th Anniversary Version-**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー りゅうおう ～40周年記念バージョン～
+  - Pre-order (re-release) · 6,020 JPY (8,030 JPY : Save 2,010 JPY) · release Apr-2027
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04782175
 - **Dragon Quest Metallic Monsters Gallery Gold Slime**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゴールデンスライム
   - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
