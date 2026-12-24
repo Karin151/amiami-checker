@@ -1,8 +1,8 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-24 15:00 (Bangkok time)
+Checked: 2026-12-24 20:00 (Bangkok time)
 
-## Metallic Monsters (38)
+## Metallic Monsters (39)
 
 - **Dragon Quest (Dragon Warrior) Metallic Monsters Gallery Zoma -Shroud of Shadows Version-**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ゾーマ ～闇の衣バージョン～
@@ -20,6 +20,10 @@ Checked: 2026-12-24 15:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー コスモキャンディ
   - Pre-order · 1,980 JPY (2,640 JPY : Save 660 JPY) · release Aug-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924048
+- 🆕 **Dragon Quest Metallic Monsters Gallery Cursed Rock**
+  - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー のろいの岩
+  - In stock · 1,890 JPY (2,530 JPY : Save 640 JPY) · release Nov-2026
+  - https://www.amiami.com/eng/detail/?gcode=GOODS-04839756
 - **Dragon Quest Metallic Monsters Gallery Darkonium Slime**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー スライムマデュラ
   - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
