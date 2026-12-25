@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-25 15:00 (Bangkok time)
+Checked: 2026-12-25 20:04 (Bangkok time)
 
 ## Metallic Monsters (38)
 
@@ -157,7 +157,7 @@ Checked: 2026-12-25 15:00 (Bangkok time)
   - Pre-order (re-release) · 6,430 JPY (8,580 JPY : Save 2,150 JPY) · release May-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-00352565
 
-## Metallic Items (11)
+## Metallic Items (10)
 
 - **Dragon Quest - Metallic Items Gallery: Last Key**
   - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー さいごのかぎ
@@ -187,10 +187,6 @@ Checked: 2026-12-25 15:00 (Bangkok time)
   - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル ロトの剣＆ロトの盾 ～40周年記念バージョン～
   - Pre-order (re-release) · 4,950 JPY (6,600 JPY : Save 1,650 JPY) · release Apr-2027
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04782177
-- **Dragon Quest Metallic Items Gallery Special Zenithian Sword & Zenithian Shield -40th Anniversary Version-**
-  - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリースペシャル 天空の剣＆天空の盾 ～40周年バージョン～
-  - In stock · 6,732 JPY (7,480 JPY : Save 748 JPY) · release Nov-2026
-  - https://www.amiami.com/eng/detail/?gcode=GOODS-04839753
 - **Dragon Quest Metallic Items Gallery Thief's Key**
   - 🇯🇵 ドラゴンクエスト メタリックアイテムズギャラリー 盗賊の鍵
   - Pre-order · 2,060 JPY (2,750 JPY : Save 690 JPY) · release Jan-2027
