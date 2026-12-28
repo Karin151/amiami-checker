@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28 15:00",
+  "checked_at": "2026-12-28 20:00",
   "items": [
     {
       "category": "Metallic Monsters",
@@ -107,18 +107,6 @@
       "full_price_jpy": 8030,
       "release": "Apr-2027",
       "url": "https://www.amiami.com/eng/detail/?gcode=GOODS-04782175",
-      "is_new": false
-    },
-    {
-      "category": "Metallic Monsters",
-      "gcode": "GOODS-04884218",
-      "name_en": "Dragon Quest Metallic Monsters Gallery Gold Slime",
-      "name_ja": "ドラゴンクエスト メタリックモンスターズギャラリー ゴールデンスライム",
-      "status": "Pre-order (re-release)",
-      "price_jpy": 2640,
-      "full_price_jpy": 3520,
-      "release": "May-2027",
-      "url": "https://www.amiami.com/eng/detail/?gcode=GOODS-04884218",
       "is_new": false
     },
     {
