@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2026-12-31 20:00 (Bangkok time)
+Checked: 2027-01-01 09:00 (Bangkok time)
 
 ## Metallic Monsters (37)
 
@@ -14,7 +14,7 @@ Checked: 2026-12-31 20:00 (Bangkok time)
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04317208
 - **Dragon Quest Metallic Monsters Gallery Bag o' laughs**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー わらいぶくろ
-  - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release Aug-2027
+  - Pre-order · 2,470 JPY (3,300 JPY : Save 830 JPY) · release 2027-08
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924045
 - **Dragon Quest Metallic Monsters Gallery Cosmo Candy**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー コスモキャンディ
