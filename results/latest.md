@@ -1,6 +1,6 @@
 # AmiAmi – Dragon Quest metal figures available
 
-Checked: 2027-01-02 15:00 (Bangkok time)
+Checked: 2027-01-02 20:15 (Bangkok time)
 
 ## Metallic Monsters (37)
 
@@ -22,7 +22,7 @@ Checked: 2027-01-02 15:00 (Bangkok time)
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04924048
 - **Dragon Quest Metallic Monsters Gallery Darkonium Slime**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー スライムマデュラ
-  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release 2027-05
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04884219
 - **Dragon Quest Metallic Monsters Gallery Dragon -40th Anniversary Version-**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー ドラゴン ～40周年記念バージョン～
@@ -86,7 +86,7 @@ Checked: 2027-01-02 15:00 (Bangkok time)
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04477641
 - **Dragon Quest Metallic Monsters Gallery Metal King**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー メタルキング
-  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release May-2027
+  - Pre-order (re-release) · 2,640 JPY (3,520 JPY : Save 880 JPY) · release 2027-05
   - https://www.amiami.com/eng/detail/?gcode=GOODS-04857508
 - **Dragon Quest Metallic Monsters Gallery Metal Rider**
   - 🇯🇵 ドラゴンクエスト メタリックモンスターズギャラリー メタルライダー
